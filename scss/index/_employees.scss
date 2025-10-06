@@ -1,0 +1,63 @@
+.employees {
+	width: 850px;
+
+	margin-top: 70px;
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+
+	&__title {
+		font-size: 57px;
+		text-align: center;
+	}
+
+	&__list {
+		width: 800px;
+		height: 300px;
+
+		background-color: #ccc;
+
+		border: 5px solid #999;
+		border-radius: 20px;
+
+		display: flex;
+		justify-content: space-around;
+		align-items: center;
+
+		&-obj {
+			width: 200px;
+			height: 250px;
+
+			background-color: #999;
+
+			border: 2px solid #555;
+			border-radius: 10px;
+
+			background-repeat: no-repeat;
+			background-size: 200px auto;
+
+			font-size: 20px;
+			color: rgb(255, 204, 36);
+			text-align: center;
+
+			display: flex;
+			align-items: flex-end;
+		}
+
+		.people1 {
+			background-image: url("../img/people/Taras Shevchenko.jpg");
+		}
+
+		.people2 {
+			background-image: url("../img/people/Lesia Ukrainka.jpg");
+			background-position-x: -73px;
+			background-size: auto 250px;
+		}
+
+		.people3 {
+			background-image: url("../img/people/Hryhoriy Skovoroda.jpg");
+		}
+	}
+}
